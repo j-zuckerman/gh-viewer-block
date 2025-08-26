@@ -1,0 +1,1 @@
+{"version":3,"file":"gh-viewer-block/index.css","mappings":";;;AAAA;EACC;AACD,C","sources":["webpack://gh-viewer-block/./src/gh-viewer-block/editor.scss"],"sourcesContent":[".wp-block-create-block-gh-viewer-block {\n\tborder: 1px dotted #f00;\n}\n"],"names":[],"sourceRoot":""}
